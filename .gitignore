@@ -1,0 +1,15 @@
+# kernel build artifacts
+*.ko
+*.o
+*.mod
+*.mod.c
+*.cmd
+.*.cmd
+modules.order
+Module.symvers
+.tmp_versions/
+# third-party reference clones used while reverse-engineering
+ref/
+# local test captures
+*.jpg
+*.mjpeg
